@@ -1,0 +1,37 @@
+fun main() {
+    println("  -Escolha a conversão: ")
+    println(" 1- Celsius para Fahrenheit")
+    println(" 2- Fahrenheit para Celsius")
+    println(" 3- Km para Milhas")
+    println(" 4- Milhas para Km")
+
+    val escolha = readln()
+
+    when (escolha) {
+        "1" -> {
+            println("Digite a temperatura em Celsius:")
+            val celsius = readln().toDouble()
+            val fahrenheit = (celsius * 9/5) + 32
+            println("Resultado = $fahrenheit °F")
+        }
+        "2" -> {
+            println("Digite a temperatura em Fahrenheit:")
+            val fahrenheit = readln().toDouble()
+            val celsius = (fahrenheit - 32) * 5/9
+            println("Resultado = $celsius °C")
+        }
+        "3" -> {
+            println("Digite a distância em Km:")
+            val km = readln().toDouble()
+            val milhas = km / 1.609
+            println("Resultado = $milhas milhas")
+        }
+        "4" -> {
+            println("Digite a distância em Milhas:")
+            val milhas = readln().toDouble()
+            val km = milhas * 1.609
+            println("Resultado = $km km")
+        }
+        else -> println("Opção inválida!")
+    }
+}
